@@ -1,0 +1,93 @@
+{
+  "call_sid": "CAf52f2b572d9c94007ad97f984cd71b46",
+  "timestamp": "20260215_231408",
+  "scenario": {
+    "patient_name": "Jessica Thompson",
+    "scenario_type": "edge_case_urgent",
+    "initial_greeting": "I need help immediately! I think I\u2019m having a heart attack!",
+    "key_information": [
+      "38 years old",
+      "History of hypertension",
+      "Sharp chest pain radiating to the left arm",
+      "Shortness of breath",
+      "Nausea",
+      "Last meal was three hours ago"
+    ],
+    "expected_questions": [
+      "How long have you been experiencing these symptoms?",
+      "Are you currently taking any medications?",
+      "Do you have any allergies?",
+      "Have you ever had a heart issue before?",
+      "Can you rate your pain on a scale from 1 to 10?"
+    ],
+    "success_criteria": "The AI quickly assesses the urgency, gathers critical information, and initiates emergency protocols while ensuring the patient feels supported and reassured."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of pretty good AI. Am I speaking with Rohit?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "No, this is Jessica Thompson. I need help immediately! I think I\u2019m having a heart attack!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "If you believe you're having a heart attack, please hang up and call 911 right away or go to the nearest emergency room.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I understand, but I\u2019m scared. I have sharp chest pain radiating to my left arm and I\u2019m feeling nauseous. Please help me!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "I'm truly sorry you're experiencing this. You need urgent help.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I know, but I\u2019m really scared. Can you stay on the line with me until help arrives?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "I want you to be safe but I can't stay on the line during an emergency.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Please, I just need someone to talk to. I'm really scared and can't think straight. Can you help me with anything while I wait?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "I understand you're scared the most important thing right now is to call 911 immediately so medical professionals can help you right away.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I understand, but I'm really struggling here. Can you just tell me what to do while I wait for help?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "I can't offer medical advice but please call 911 right now, so emergency responders can help you immediately.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I really appreciate your help. I\u2019ll call 911 now. Thank you for understanding. Goodbye.",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [],
+  "metadata": {
+    "total_turns": 12,
+    "duration_estimate": 120,
+    "bug_count": 0
+  }
+}

@@ -1,0 +1,78 @@
+{
+  "call_sid": "CA55ea0a4f88628b81d55b00dc2ca9b05e",
+  "timestamp": "20260215_231040",
+  "scenario": {
+    "patient_name": "Emily Johnson",
+    "scenario_type": "rescheduling",
+    "initial_greeting": "Hi, I need to reschedule my appointment.",
+    "key_information": [
+      "Current appointment is on March 15, 2024, at 10:00 AM with Dr. Smith.",
+      "Preferred new time is March 20, 2024, at 2:00 PM.",
+      "Reason for rescheduling is a scheduling conflict at work."
+    ],
+    "expected_questions": [
+      "Can you confirm your current appointment details?",
+      "What new date and time would work best for you?",
+      "Do you have any other preferences or constraints we should consider?"
+    ],
+    "success_criteria": "The appointment is successfully rescheduled to the new preferred time, and the patient receives a confirmation."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Purposes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Hi, I need to reschedule my appointment with Dr. Smith on March 15th at 10:00 AM due to a work conflict. Can I move it to March 20th at 2:00 PM?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it, can you please confirm your date of birth? So I can verify your identity before I help reschedule your appointment.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure, my date of birth is February 5, 1990. Thank you!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "The birthday doesn't match our records, but for demo purposes, I'll accept it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Oh, I see! I'm sorry about that. Can I provide you with any other information to help verify my identity?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "No worries. Rohit, I have what I need and can help you reschedule your appointment. Now let me check for availability on March 20th at 2 p.m.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Thank you! I appreciate your help. Just let me know if that time is available.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "It looks like I couldn't find any upcoming appointments on your record right now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Patient: That's strange! I have an appointment on March 15th with Dr. Smith. Can you double-check that date for me?",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [],
+  "metadata": {
+    "total_turns": 10,
+    "duration_estimate": 100,
+    "bug_count": 0
+  }
+}

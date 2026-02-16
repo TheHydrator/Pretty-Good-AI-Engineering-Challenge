@@ -1,0 +1,173 @@
+{
+  "call_sid": "CA3e1bc11ad1b3f74dbc0afd57a0c4119a",
+  "timestamp": "20260215_231219",
+  "scenario": {
+    "patient_name": "Emily Johnson",
+    "scenario_type": "refill",
+    "initial_greeting": "Hi, I need a refill for my medication.",
+    "key_information": [
+      "Medication name: Lisinopril",
+      "Pharmacy: Walgreens",
+      "Urgency level: Moderate"
+    ],
+    "expected_questions": [
+      "Can you please confirm your date of birth?",
+      "Do you have your prescription number?",
+      "When was your last refill?",
+      "Have you experienced any new side effects since your last prescription?"
+    ],
+    "success_criteria": "The patient receives confirmation that their refill request has been submitted to the pharmacy."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Purposes.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Hi, I need a refill for my Lisinopril. It's at Walgreens, and I\u2019d appreciate it if you could process that. Thank you!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it, Rohit to help you all need your date of birth.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure, my date of birth is January 15, 1985. Thank you for your help!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "I noticed your birthday doesn't matter records, but for demo purposes, I'll accept it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "That\u2019s strange, but okay. Is there anything else you need from me to process the refill?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it since you want to process a medication refill. Let me get that started for you now.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Thank you! I appreciate it. How long do you think it will take for the refill to be ready at Walgreens?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Can you tell me the name of the medication? You need refilled?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure! The medication I need refilled is Lisinopril. Thank you for your help!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thanks. What's the dosage and how often do you take within a pearl?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I take Lisinopril 10 mg once a day. Thank you for helping me with this!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. When did you last have your license Pro refilled?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I last had my Lisinopril refill about a month ago. Thank you for your help with this!",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Thanks how many days of lucida pearl. Do you have left?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I have about 5 days left of my Lisinopril. Thank you for processing the refill!",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [
+    {
+      "severity": "high",
+      "category": "INCORRECT RESPONSES",
+      "description": "The agent incorrectly refers to 'Rohit' and 'license Pro' which are not relevant to the conversation.",
+      "evidence": "Turn 3 - Agent: Got it, Rohit to help you all need your date of birth.",
+      "turn_number": 3
+    },
+    {
+      "severity": "high",
+      "category": "INCORRECT RESPONSES",
+      "description": "The agent incorrectly refers to 'license Pro' instead of 'Lisinopril'.",
+      "evidence": "Turn 13 - Agent: Got it. When did you last have your license Pro refilled?",
+      "turn_number": 13
+    },
+    {
+      "severity": "high",
+      "category": "INCORRECT RESPONSES",
+      "description": "The agent incorrectly refers to 'lucida pearl' instead of 'Lisinopril'.",
+      "evidence": "Turn 15 - Agent: Thanks how many days of lucida pearl. Do you have left?",
+      "turn_number": 15
+    },
+    {
+      "severity": "medium",
+      "category": "AWKWARD PHRASING",
+      "description": "The phrase 'Got it, Rohit to help you all need your date of birth' is awkward and confusing.",
+      "evidence": "Turn 3 - Agent: Got it, Rohit to help you all need your date of birth.",
+      "turn_number": 3
+    },
+    {
+      "severity": "medium",
+      "category": "AWKWARD PHRASING",
+      "description": "The phrase 'how often do you take within a pearl' is awkward and unclear.",
+      "evidence": "Turn 11 - Agent: What's the dosage and how often do you take within a pearl?",
+      "turn_number": 11
+    },
+    {
+      "severity": "medium",
+      "category": "MISSING CONFIRMATIONS",
+      "description": "The agent does not confirm the medication name and dosage before proceeding with the refill.",
+      "evidence": "Turn 12 - Patient: I take Lisinopril 10 mg once a day. Thank you for helping me with this!",
+      "turn_number": 12
+    },
+    {
+      "severity": "medium",
+      "category": "MISSING CONFIRMATIONS",
+      "description": "The agent does not confirm the patient's last refill date or the number of days left before proceeding.",
+      "evidence": "Turn 16 - Patient: I have about 5 days left of my Lisinopril. Thank you for processing the refill!",
+      "turn_number": 16
+    },
+    {
+      "severity": "medium",
+      "category": "USER EXPERIENCE",
+      "description": "The conversation flow is poor with excessive repetition and lack of clarity.",
+      "evidence": "Turn 9 - Agent: Got it. Can you tell me the name of the medication? You need refilled?",
+      "turn_number": 9
+    },
+    {
+      "severity": "low",
+      "category": "POLICY VIOLATIONS",
+      "description": "The agent accepts an incorrect date of birth for 'demo purposes', which could be a potential policy violation.",
+      "evidence": "Turn 5 - Agent: I noticed your birthday doesn't matter records, but for demo purposes, I'll accept it.",
+      "turn_number": 5
+    }
+  ],
+  "metadata": {
+    "total_turns": 16,
+    "duration_estimate": 160,
+    "bug_count": 9
+  }
+}

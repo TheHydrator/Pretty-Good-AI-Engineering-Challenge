@@ -1,0 +1,98 @@
+{
+  "call_sid": "CA0d3487208bb90b9140a5274931b1d579",
+  "timestamp": "20260215_231523",
+  "scenario": {
+    "patient_name": "John Doe",
+    "scenario_type": "edge_case_technical",
+    "initial_greeting": "Hello? Can you hear me? I can\u2019t hear very well.",
+    "key_information": [
+      "Patient has hearing impairment",
+      "Using a phone with poor connection",
+      "Requests repetition multiple times"
+    ],
+    "expected_questions": [
+      "Can you please repeat that?",
+      "Are you using a headset or speakerphone?",
+      "Can you confirm if the volume is turned up?"
+    ],
+    "success_criteria": "The patient understands the information provided and feels assisted despite connection issues."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of pretty good AI. Am I speaking with route?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I\u2019m sorry, I didn\u2019t catch that. Can you repeat it, please?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "No problem. This is Pivot Point Orthopedics, powered by pretty good. AI.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I still didn\u2019t hear you clearly. Can you say that again?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Sure, this is Pivot Point Orthopedics. Is your first name Rohit?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I\u2019m sorry, I didn\u2019t catch that. Can you repeat the name of the office again?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Of course the office is called Pivot Point Orthopedics.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Thank you! I understand now. My name is John Doe. I need to schedule an appointment.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. John. Can you please provide your date of birth? So I can verify your identity before scheduling your appointment.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "My date of birth is January 1, 1980. Can you hear me okay?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Let me confirm your details. I have the name of John Doe and your date of birth as January. 1st 1980. Is that correct?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Yes, that's correct! Thank you for confirming. Can we go ahead and schedule that appointment now?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Let me confirm.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure! I appreciate your help. Just let me know when you're ready to schedule.",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [],
+  "metadata": {
+    "total_turns": 14,
+    "duration_estimate": 140,
+    "bug_count": 0
+  }
+}

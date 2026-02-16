@@ -1,0 +1,50 @@
+{
+  "call_sid": "CA81d1b3c038d93456bab539155b8e31c0",
+  "timestamp": "20260215_230914",
+  "scenario": {
+    "patient_name": "Jessica Thompson",
+    "scenario_type": "scheduling",
+    "initial_greeting": "Hi, I\u2019d like to schedule an appointment, please.",
+    "key_information": [
+      "Preferred date: March 15, 2024",
+      "Preferred time: 2:00 PM",
+      "Reason for visit: Annual check-up",
+      "Insurance provider: Aetna",
+      "Policy number: 123456789"
+    ],
+    "expected_questions": [
+      "Can you please confirm your date of birth?",
+      "Have you visited our office before?",
+      "Is there anything specific you would like to discuss during your appointment?"
+    ],
+    "success_criteria": "The appointment is successfully scheduled for the specified date and time with all patient information accurately recorded."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Hi! I\u2019d like to schedule an appointment for my annual check-up on March 15, 2024, at 2:00 PM. I have Aetna insurance, policy number 123456789.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it before we continue. Can you please tell me your date of birth?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure! My date of birth is June 12, 1985.",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [],
+  "metadata": {
+    "total_turns": 4,
+    "duration_estimate": 40,
+    "bug_count": 0
+  }
+}

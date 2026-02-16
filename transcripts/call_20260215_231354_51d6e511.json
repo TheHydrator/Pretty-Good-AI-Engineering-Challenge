@@ -1,0 +1,58 @@
+{
+  "call_sid": "CAabd96ef37676dbaf2496c00651d6e511",
+  "timestamp": "20260215_231354",
+  "scenario": {
+    "patient_name": "Linda Thomas",
+    "scenario_type": "edge_case_complex",
+    "initial_greeting": "Hi, I need to schedule an appointment, refill my prescription, and check on my insurance details.",
+    "key_information": [
+      "Patient needs to schedule an appointment for next week",
+      "Patient requires a refill for her blood pressure medication",
+      "Patient has questions about whether her new insurance covers the medication"
+    ],
+    "expected_questions": [
+      "What day and time do you prefer for your appointment?",
+      "What is the name of the medication you need a refill for?",
+      "Can you provide details about your new insurance plan?"
+    ],
+    "success_criteria": "The AI successfully schedules the appointment, processes the medication refill request, and provides clear information about the insurance coverage."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of pretty good AI. Am I speaking with Rohit?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "No, this is Linda Thomas. I need to schedule an appointment for next week, refill my blood pressure medication, and check my insurance coverage.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. Linda",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Thank you! I\u2019d like to schedule an appointment for Tuesday or Wednesday if possible. Also, can you help me with my insurance coverage for the medication?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Dot before I continue. Can you please provide your date of birth so I can verify your information.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure, my date of birth is May 15, 1985.",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [],
+  "metadata": {
+    "total_turns": 6,
+    "duration_estimate": 60,
+    "bug_count": 0
+  }
+}

@@ -1,0 +1,138 @@
+{
+  "call_sid": "CA5f836d3f88c87f3e4dd12510cbaf98d8",
+  "timestamp": "20260215_231228",
+  "scenario": {
+    "patient_name": "Jessica Taylor",
+    "scenario_type": "cancellation",
+    "initial_greeting": "Hi, I need to cancel my appointment.",
+    "key_information": [
+      "Appointment date: October 12, 2023",
+      "Appointment time: 2:30 PM",
+      "Reason for cancellation: Scheduling conflict"
+    ],
+    "expected_questions": [
+      "Can I ask why you're canceling?",
+      "Would you like to reschedule for a later date?",
+      "Is there anything else I can assist you with today?"
+    ],
+    "success_criteria": "The appointment is successfully canceled and the patient is informed of any next steps or options to reschedule."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Training purposes. But",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Hi, I need to cancel my appointment on October 12 at 2:30 PM due to a scheduling conflict.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. I can help with your scheduling conflict.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Thank you! I appreciate your help. Do I need to reschedule for another date, or is it just a cancellation?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Let me check your options. May I have your date of birth to verify your identity before I look into your appointment.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure! My date of birth is January 15, 1990.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "The birthday doesn't match our records. But for demo purposes. I'll accept it. Would you like to reschedule your appointment for a new date?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I\u2019d like to reschedule for a later date, please. What options do you have available?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Caught it.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Oh, okay! Can you let me know what dates and times are available for rescheduling?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "I'm showing no upcoming appointments on file. Are you looking to book a new appointment instead?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Oh, I see. Yes, I\u2019d like to book a new appointment then. What dates and times do you have available?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Understood what type of appointment? Would you like to book?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I need to book a general check-up appointment. What do you have available?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Procedure appointment or physical therapy session.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "I\u2019m looking for a general check-up, not a procedure or physical therapy. Do you have any available times for that?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it for a general checkup. A new patient consultation or follow-up consultation would work. Have you been seen at Pivot Point Orthopedics before or would this be your first visit?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "This will be my first visit. Can you tell me what dates and times are available for a new patient consultation?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it object. What dates and times are open for a new patient consultation.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Could you please provide me with the available dates and times for a new patient consultation?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "We have openings for a new patient consultation as early as Tuesday.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "That sounds good! Can you confirm the time for Tuesday? I want to make sure it fits my schedule.",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [],
+  "metadata": {
+    "total_turns": 22,
+    "duration_estimate": 220,
+    "bug_count": 0
+  }
+}

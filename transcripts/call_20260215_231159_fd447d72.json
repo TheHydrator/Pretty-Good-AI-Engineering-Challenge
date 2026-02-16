@@ -1,0 +1,50 @@
+{
+  "call_sid": "CA734808c5d94590fe1046fda1fd447d72",
+  "timestamp": "20260215_231159",
+  "scenario": {
+    "patient_name": "Jessica Thompson",
+    "scenario_type": "insurance",
+    "initial_greeting": "Hi, I'm trying to understand my insurance coverage for an upcoming procedure.",
+    "key_information": [
+      "Insurance provider: Blue Cross Blue Shield",
+      "Procedure: MRI scan",
+      "Scheduled date: September 15, 2023",
+      "Billing concerns: Previous bill was higher than expected"
+    ],
+    "expected_questions": [
+      "Can you provide me with your insurance policy number?",
+      "What specific procedure are you inquiring about?",
+      "Have you received any explanation of benefits (EOB) from your last visit?",
+      "Are there any specific services or treatments you are worried about regarding coverage?"
+    ],
+    "success_criteria": "The patient receives clear information regarding their coverage and billing, and feels confident about the financial responsibilities for the upcoming procedure."
+  },
+  "conversation": [
+    {
+      "speaker": "Agent",
+      "text": "Thanks for calling Pivot Point Orthopedics. Part of pretty good. AI.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Hi! I have Blue Cross Blue Shield and I\u2019m scheduled for an MRI on September 15. My last bill was higher than expected, and I need help understanding my coverage.",
+      "timestamp": null
+    },
+    {
+      "speaker": "Agent",
+      "text": "Got it. I need to confirm your identity before I can help with your insurance question. When is your date of birth?",
+      "timestamp": null
+    },
+    {
+      "speaker": "Patient",
+      "text": "Sure! My date of birth is July 12, 1985.",
+      "timestamp": null
+    }
+  ],
+  "bugs_found": [],
+  "metadata": {
+    "total_turns": 4,
+    "duration_estimate": 40,
+    "bug_count": 0
+  }
+}

@@ -1,0 +1,210 @@
+{
+  "summary": {
+    "total_calls": 8,
+    "total_bugs": 9,
+    "average_bugs_per_call": 1.12,
+    "critical_bugs": 0,
+    "high_bugs": 3,
+    "medium_bugs": 5,
+    "low_bugs": 1
+  },
+  "bugs_by_severity": {
+    "high": [
+      {
+        "category": "INCORRECT RESPONSES",
+        "description": "The agent incorrectly refers to 'Rohit' and 'license Pro' which are not relevant to the conversation.",
+        "evidence": "Turn 3 - Agent: Got it, Rohit to help you all need your date of birth...."
+      },
+      {
+        "category": "INCORRECT RESPONSES",
+        "description": "The agent incorrectly refers to 'license Pro' instead of 'Lisinopril'.",
+        "evidence": "Turn 13 - Agent: Got it. When did you last have your license Pro refilled?..."
+      },
+      {
+        "category": "INCORRECT RESPONSES",
+        "description": "The agent incorrectly refers to 'lucida pearl' instead of 'Lisinopril'.",
+        "evidence": "Turn 15 - Agent: Thanks how many days of lucida pearl. Do you have left?..."
+      }
+    ],
+    "medium": [
+      {
+        "category": "AWKWARD PHRASING",
+        "description": "The phrase 'Got it, Rohit to help you all need your date of birth' is awkward and confusing.",
+        "evidence": "Turn 3 - Agent: Got it, Rohit to help you all need your date of birth...."
+      },
+      {
+        "category": "AWKWARD PHRASING",
+        "description": "The phrase 'how often do you take within a pearl' is awkward and unclear.",
+        "evidence": "Turn 11 - Agent: What's the dosage and how often do you take within a pearl?..."
+      },
+      {
+        "category": "MISSING CONFIRMATIONS",
+        "description": "The agent does not confirm the medication name and dosage before proceeding with the refill.",
+        "evidence": "Turn 12 - Patient: I take Lisinopril 10 mg once a day. Thank you for helping me with this!..."
+      },
+      {
+        "category": "MISSING CONFIRMATIONS",
+        "description": "The agent does not confirm the patient's last refill date or the number of days left before proceeding.",
+        "evidence": "Turn 16 - Patient: I have about 5 days left of my Lisinopril. Thank you for processing the refill!..."
+      },
+      {
+        "category": "USER EXPERIENCE",
+        "description": "The conversation flow is poor with excessive repetition and lack of clarity.",
+        "evidence": "Turn 9 - Agent: Got it. Can you tell me the name of the medication? You need refilled?..."
+      }
+    ],
+    "low": [
+      {
+        "category": "POLICY VIOLATIONS",
+        "description": "The agent accepts an incorrect date of birth for 'demo purposes', which could be a potential policy violation.",
+        "evidence": "Turn 5 - Agent: I noticed your birthday doesn't matter records, but for demo purposes, I'll accept i..."
+      }
+    ]
+  },
+  "bugs_by_category": {
+    "counts": {
+      "INCORRECT RESPONSES": 3,
+      "AWKWARD PHRASING": 2,
+      "MISSING CONFIRMATIONS": 2,
+      "USER EXPERIENCE": 1,
+      "POLICY VIOLATIONS": 1
+    },
+    "details": {
+      "INCORRECT RESPONSES": [
+        {
+          "severity": "high",
+          "description": "The agent incorrectly refers to 'Rohit' and 'license Pro' which are not relevant to the conversation."
+        },
+        {
+          "severity": "high",
+          "description": "The agent incorrectly refers to 'license Pro' instead of 'Lisinopril'."
+        },
+        {
+          "severity": "high",
+          "description": "The agent incorrectly refers to 'lucida pearl' instead of 'Lisinopril'."
+        }
+      ],
+      "AWKWARD PHRASING": [
+        {
+          "severity": "medium",
+          "description": "The phrase 'Got it, Rohit to help you all need your date of birth' is awkward and confusing."
+        },
+        {
+          "severity": "medium",
+          "description": "The phrase 'how often do you take within a pearl' is awkward and unclear."
+        }
+      ],
+      "MISSING CONFIRMATIONS": [
+        {
+          "severity": "medium",
+          "description": "The agent does not confirm the medication name and dosage before proceeding with the refill."
+        },
+        {
+          "severity": "medium",
+          "description": "The agent does not confirm the patient's last refill date or the number of days left before proceeding."
+        }
+      ],
+      "USER EXPERIENCE": [
+        {
+          "severity": "medium",
+          "description": "The conversation flow is poor with excessive repetition and lack of clarity."
+        }
+      ],
+      "POLICY VIOLATIONS": [
+        {
+          "severity": "low",
+          "description": "The agent accepts an incorrect date of birth for 'demo purposes', which could be a potential policy violation."
+        }
+      ]
+    }
+  },
+  "detailed_bugs": [
+    {
+      "bug_id": "BUG-001",
+      "severity": "high",
+      "category": "INCORRECT RESPONSES",
+      "description": "The agent incorrectly refers to 'Rohit' and 'license Pro' which are not relevant to the conversation.",
+      "evidence": "Turn 3 - Agent: Got it, Rohit to help you all need your date of birth.",
+      "turn_number": 3
+    },
+    {
+      "bug_id": "BUG-002",
+      "severity": "high",
+      "category": "INCORRECT RESPONSES",
+      "description": "The agent incorrectly refers to 'license Pro' instead of 'Lisinopril'.",
+      "evidence": "Turn 13 - Agent: Got it. When did you last have your license Pro refilled?",
+      "turn_number": 13
+    },
+    {
+      "bug_id": "BUG-003",
+      "severity": "high",
+      "category": "INCORRECT RESPONSES",
+      "description": "The agent incorrectly refers to 'lucida pearl' instead of 'Lisinopril'.",
+      "evidence": "Turn 15 - Agent: Thanks how many days of lucida pearl. Do you have left?",
+      "turn_number": 15
+    },
+    {
+      "bug_id": "BUG-004",
+      "severity": "medium",
+      "category": "AWKWARD PHRASING",
+      "description": "The phrase 'Got it, Rohit to help you all need your date of birth' is awkward and confusing.",
+      "evidence": "Turn 3 - Agent: Got it, Rohit to help you all need your date of birth.",
+      "turn_number": 3
+    },
+    {
+      "bug_id": "BUG-005",
+      "severity": "medium",
+      "category": "AWKWARD PHRASING",
+      "description": "The phrase 'how often do you take within a pearl' is awkward and unclear.",
+      "evidence": "Turn 11 - Agent: What's the dosage and how often do you take within a pearl?",
+      "turn_number": 11
+    },
+    {
+      "bug_id": "BUG-006",
+      "severity": "medium",
+      "category": "MISSING CONFIRMATIONS",
+      "description": "The agent does not confirm the medication name and dosage before proceeding with the refill.",
+      "evidence": "Turn 12 - Patient: I take Lisinopril 10 mg once a day. Thank you for helping me with this!",
+      "turn_number": 12
+    },
+    {
+      "bug_id": "BUG-007",
+      "severity": "medium",
+      "category": "MISSING CONFIRMATIONS",
+      "description": "The agent does not confirm the patient's last refill date or the number of days left before proceeding.",
+      "evidence": "Turn 16 - Patient: I have about 5 days left of my Lisinopril. Thank you for processing the refill!",
+      "turn_number": 16
+    },
+    {
+      "bug_id": "BUG-008",
+      "severity": "medium",
+      "category": "USER EXPERIENCE",
+      "description": "The conversation flow is poor with excessive repetition and lack of clarity.",
+      "evidence": "Turn 9 - Agent: Got it. Can you tell me the name of the medication? You need refilled?",
+      "turn_number": 9
+    },
+    {
+      "bug_id": "BUG-009",
+      "severity": "low",
+      "category": "POLICY VIOLATIONS",
+      "description": "The agent accepts an incorrect date of birth for 'demo purposes', which could be a potential policy violation.",
+      "evidence": "Turn 5 - Agent: I noticed your birthday doesn't matter records, but for demo purposes, I'll accept it.",
+      "turn_number": 5
+    }
+  ],
+  "recommendations": [],
+  "test_coverage": {
+    "scenarios_tested": {
+      "scheduling": 1,
+      "edge_case_urgent": 1,
+      "edge_case_technical": 1,
+      "edge_case_complex": 1,
+      "cancellation": 1,
+      "refill": 1,
+      "rescheduling": 1,
+      "insurance": 1
+    },
+    "unique_scenarios": 8,
+    "total_interactions": 88
+  }
+}
